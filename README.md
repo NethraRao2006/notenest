@@ -72,27 +72,6 @@ Future updates will include full save and retrieval functionality.
 - CSS  
 - JavaScript  
 
----
-
-## 📈 Learning Outcome
-
-This project helped me:
-- Improve frontend development skills  
-- Understand UI/UX design basics  
-- Build and organize a complete project  
-- Think about real-world feature implementation  
-
----
-
-## 💡 Future Goal
-
-I plan to enhance Note Nest into a fully functional, interactive personal diary with advanced features and better user experience.
-
----
-
-## 📌 Project Status
-
-🚧 In Progress / Improving Continuously
 
 ---
 
